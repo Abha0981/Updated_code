@@ -22,10 +22,22 @@ class Queue{
         }
         else
         {
-            start = (start+1)%5;
+            end = (end+1)%5;
+            q[end]= x;
+            currentSize++;
         }
     }
-    int pop(){}
+    int pop(){
+        if(currentSize == 0)
+        {
+            cout<<"Queue is empty"<<endl;
+            return -1;
+        }
+        start = (start+1)%5;
+        cout<<"Element popped is "<<q[start]<<endl;
+        currentSize--;
+        return 0;
+    }
     int top(){}
     int sizeOfQueue(){}
     
