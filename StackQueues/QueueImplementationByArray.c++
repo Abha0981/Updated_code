@@ -38,18 +38,31 @@ class Queue{
         currentSize--;
         return 0;
     }
-    int top(){}
+    int top(){
+        if(currentSize == 0)
+        {
+            cout<<"Queue is empty there is no top element"<<endl;
+            return -1;
+        }
+        cout<<"Top element is "<<q[start]<<endl;
+        return 0;
+    }
     int sizeOfQueue()
     {
         cout<<"Size of Queue "<<currentSize<<endl;
         return currentSize;
-
     }
     
 };
 int main()
 {
     Queue q;
-    q.pop();
+    q.push(1);
+    q.push(1);
+    q.top();
+    q.sizeOfQueue();
+    q.push(5);
+    q.push(9);
+    q.push(10);
     return 0;
 }
