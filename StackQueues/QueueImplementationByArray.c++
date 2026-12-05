@@ -20,10 +20,10 @@ class Queue{
             cout<<"Queue is full"<<endl;
             return -1;
         }
-        else
-        {
+        
+        
             end = (end+1)%5;
-        }
+        
          q[end]= x;
         currentSize++;
     }
