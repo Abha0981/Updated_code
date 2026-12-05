@@ -39,7 +39,12 @@ class Queue{
         return 0;
     }
     int top(){}
-    int sizeOfQueue(){}
+    int sizeOfQueue()
+    {
+        cout<<"Size of Queue "<<currentSize<<endl;
+        return currentSize;
+
+    }
     
 };
 int main()
