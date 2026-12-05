@@ -23,9 +23,9 @@ class Queue{
         else
         {
             end = (end+1)%5;
-            q[end]= x;
-            currentSize++;
         }
+         q[end]= x;
+        currentSize++;
     }
     int pop(){
         if(currentSize == 0)
@@ -58,7 +58,7 @@ int main()
 {
     Queue q;
     q.push(1);
-    q.push(1);
+    q.push(10);
     q.top();
     q.sizeOfQueue();
     q.push(5);
