@@ -15,7 +15,7 @@ class Queue{
             end++;
             return -1;
         }
-        else if(currentSize == 5)
+        if(currentSize == 5)
         {
             cout<<"Queue is full"<<endl;
             return -1;
