@@ -8,24 +8,26 @@ class Queue{
     int currentSize = 0;
     public:
     int push(int x){
-        if(currentSize == 0)
-        {
-            cout<<"queue is Empty"<<endl;
-            start++;
-            end++;
-            return -1;
-        }
         if(currentSize == 5)
         {
             cout<<"Queue is full"<<endl;
             return -1;
+            
+        }
+        if(currentSize == 0)
+        {
+            start=end=0;
         }
         
+        else
+        {
+        end = (end+1)%5;
+        }
         
-            end = (end+1)%5;
-        
-         q[end]= x;
+        q[end]= x;
+        cout<<"pushed element: "<<q[end]<<endl;
         currentSize++;
+        return 0;
     }
     int pop(){
         if(currentSize == 0)
@@ -33,8 +35,8 @@ class Queue{
             cout<<"Queue is empty"<<endl;
             return -1;
         }
-        start = (start+1)%5;
         cout<<"Element popped is "<<q[start]<<endl;
+        start = (start+1)%5;
         currentSize--;
         return 0;
     }
@@ -57,8 +59,15 @@ class Queue{
 int main()
 {
     Queue q;
+    q.pop();
+    q.push(20);
     q.push(1);
     q.push(10);
+    q.push(100);
+    q.push(90);
+    q.push(203);
+    q.pop();
+    q.pop();
     q.top();
     q.sizeOfQueue();
     q.push(5);
